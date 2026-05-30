@@ -29,6 +29,11 @@ export const metadata: Metadata = {
       "No job too big or small. Owner-operated landscaping, lawn care, pressure washing & more. Serving Lake Wales and Polk County. Open 24/7.",
   },
   robots: { index: true, follow: true },
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
 export const viewport: Viewport = {

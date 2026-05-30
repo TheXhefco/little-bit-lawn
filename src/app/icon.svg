@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Forest green rounded square background -->
+  <rect width="32" height="32" rx="7" fill="#1b3a2b"/>
+  <!-- Lime leaf shape (stylised single leaf) -->
+  <path
+    d="M16 6
+       C16 6 24 9 24 17
+       C24 22 20.5 25.5 16 26
+       C11.5 25.5 8 22 8 17
+       C8 9 16 6 16 6 Z"
+    fill="#a8e063"
+  />
+  <!-- Leaf centre vein -->
+  <line x1="16" y1="10" x2="16" y2="24" stroke="#1b3a2b" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Small side veins -->
+  <line x1="16" y1="14" x2="20" y2="17" stroke="#1b3a2b" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+  <line x1="16" y1="14" x2="12" y2="17" stroke="#1b3a2b" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+  <line x1="16" y1="18" x2="20.5" y2="20" stroke="#1b3a2b" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+  <line x1="16" y1="18" x2="11.5" y2="20" stroke="#1b3a2b" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+</svg>
