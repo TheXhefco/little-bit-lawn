@@ -37,6 +37,7 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-y: scroll; /* keeps scrollbar always visible, prevents layout shift */
 }
 
 body {
@@ -55,33 +56,37 @@ body {
 }
 
 /* ── Custom scrollbar ─────────────────────────────── */
-::-webkit-scrollbar {
+
+/* Firefox — must live on the scrolling root */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #1b3a2b #f4efe6;
+}
+
+/* Chromium / Safari */
+html::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
-::-webkit-scrollbar-track {
+html::-webkit-scrollbar-track {
   background: #f4efe6;
+  border-radius: 9999px;
 }
 
-::-webkit-scrollbar-thumb {
+html::-webkit-scrollbar-thumb {
   background: #1b3a2b;
   border-radius: 9999px;
   border: 2px solid #f4efe6;
+  transition: background 0.2s;
 }
 
-::-webkit-scrollbar-thumb:hover {
+html::-webkit-scrollbar-thumb:hover {
   background: #2e7d4f;
 }
 
-::-webkit-scrollbar-corner {
+html::-webkit-scrollbar-corner {
   background: #f4efe6;
-}
-
-/* Firefox */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #1b3a2b #f4efe6;
 }
 
 .font-display { font-family: var(--font-display); }
